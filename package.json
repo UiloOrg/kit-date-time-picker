@@ -90,31 +90,5 @@
   },
   "publishConfig": {
     "access": "restricted"
-  },
-  "uilo": {
-    "name": "UDateTimePicker",
-    "since": "0.1.0",
-    "examplesOrder": [
-      "BasicDemo",
-      "SizesDemo",
-      "StatesDemo",
-      "SecondsDemo",
-      "LimitsDemo",
-      "StepDemo",
-      "DisabledOptionsDemo",
-      "DefaultTimeDemo",
-      "ShortcutsDemo",
-      "CalendarDisplayDemo",
-      "ConfirmDemo",
-      "ScrollDemo",
-      "SlotsDemo",
-      "EventsDemo"
-    ],
-    "readmeBanner": {
-      "light": "./assets/uilo-kit-lockup.svg",
-      "dark": "./assets/uilo-kit-lockup-dark.svg",
-      "alt": "Uilo Kit",
-      "width": 168
-    }
   }
 }
