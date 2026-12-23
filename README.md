@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-date-time-picker/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit TSDoc in the component `<script>` block, copy in `src/i18n/*.json`, or `uilo` in `package.json`, then run `pnpm docs:gen`.
-
 Combine a calendar and time columns in one panel to pick a date time, with step, limits, clearing and a touch segmented sheet.
 
 - Category: Form

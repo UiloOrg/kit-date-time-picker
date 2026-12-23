@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-date-time-picker/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 在同一个面板内组合日历与时间列选择日期时间，支持步长、可选区间、清空与触屏分段面板。
 
 - 分类：表单
