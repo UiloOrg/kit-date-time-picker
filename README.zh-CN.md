@@ -12,7 +12,6 @@
 在同一个面板内组合日历与时间列选择日期时间，支持步长、可选区间、清空与触屏分段面板。
 
 - 分类：表单
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-date-time-picker](https://github.com/UiloOrg/kit-date-time-picker)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/date-time-picker](https://uiloorg.github.io/kit/zh-CN/components/date-time-picker)
 

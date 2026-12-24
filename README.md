@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-date-time-picker/blob/ma
 Combine a calendar and time columns in one panel to pick a date time, with step, limits, clearing and a touch segmented sheet.
 
 - Category: Form
-- Since: 0.1.0
 - Repository: [UiloOrg/kit-date-time-picker](https://github.com/UiloOrg/kit-date-time-picker)
 - Documentation: [uiloorg.github.io/kit/components/date-time-picker](https://uiloorg.github.io/kit/components/date-time-picker)
 
