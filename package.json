@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-date-time-picker",
   "version": "1.0.0",
-  "description": "Uilo base-vue UDateTimePicker 日期时间选择器组件",
+  "description": "UDateTimePicker date-time picker component for Uilo base-vue",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
